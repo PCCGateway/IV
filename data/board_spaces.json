@@ -1,0 +1,483 @@
+{
+  "A1": {
+    "features": [
+      "Public Park",
+      "City Hall",
+      "Low-Income Housing"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Civic / Low-Income Edge"
+  },
+  "A2": {
+    "features": [
+      "Landfill",
+      "Public School",
+      "Transit Stop"
+    ],
+    "studentInfluence": [
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Environmental Burden Zone"
+  },
+  "A3": {
+    "features": [
+      "Low-Income Housing",
+      "Industrial Area",
+      "Transit Stop"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Industrial Low-Income Corridor"
+  },
+  "A4": {
+    "features": [
+      "Middle-Class Housing",
+      "Low-Income Housing",
+      "Grocery Store"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Mixed Housing"
+  },
+  "A5": {
+    "features": [
+      "Public School",
+      "Grocery Store",
+      "Hospital",
+      "Police Station"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Resource Cluster"
+  },
+  "A6": {
+    "features": [
+      "Public Park",
+      "Recreation Center",
+      "Low-Income Housing"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Community Support Zone"
+  },
+  "A7": {
+    "features": [
+      "Low-Income Housing",
+      "Transit Stop",
+      "Public School"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Transit-Dependent Neighborhood"
+  },
+  "A8": {
+    "features": [
+      "Recreation Center",
+      "Public Park",
+      "Highway",
+      "Transit Stop"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Mobility / Recreation Zone"
+  },
+  "A9": {
+    "features": [
+      "Business District",
+      "Middle-Class Housing",
+      "Highway"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Transition Corridor"
+  },
+  "A10": {
+    "features": [
+      "Highway",
+      "Grocery Store",
+      "Public School",
+      "Landfill"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Outer Edge"
+  },
+  "B1": {
+    "features": [
+      "Grocery Store",
+      "Public Park",
+      "Highway"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Food Access / Highway Edge"
+  },
+  "B10": {
+    "features": [
+      "Hospital",
+      "Middle-Class Housing",
+      "Jail"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Institutional Edge"
+  },
+  "C1": {
+    "features": [
+      "Police Station",
+      "Private School",
+      "Community Garden",
+      "Low-Income Housing"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Mixed Access Zone"
+  },
+  "C10": {
+    "features": [
+      "Transit Stop",
+      "Middle-Class Housing",
+      "Low-Income Housing"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Transit Mixed Housing"
+  },
+  "D1": {
+    "features": [
+      "Elite Housing",
+      "Country Club",
+      "Public School"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Elite / Education Edge"
+  },
+  "D10": {
+    "features": [
+      "Industrial Area",
+      "Hospital",
+      "Public Park",
+      "Low-Income Housing"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Industrial Resource Zone"
+  },
+  "E1": {
+    "features": [
+      "Jail",
+      "Hospital",
+      "City Hall"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity"
+    ],
+    "district": "Justice / Civic Zone"
+  },
+  "E10": {
+    "features": [
+      "Business District",
+      "Middle-Class Housing",
+      "Public Park"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Downtown Green Edge"
+  },
+  "F1": {
+    "features": [
+      "Landfill",
+      "Golf Course",
+      "Highway",
+      "Police Station"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Contradiction Zone"
+  },
+  "F10": {
+    "features": [
+      "Public Park",
+      "Middle-Class Housing",
+      "Recreation Center"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Middle-Class Resource Zone"
+  },
+  "G1": {
+    "features": [
+      "Elite Housing",
+      "Country Club",
+      "Grocery Store"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Elite Resource Zone"
+  },
+  "G10": {
+    "features": [
+      "Private School",
+      "Middle-Class Housing",
+      "Hospital"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Education / Healthcare Zone"
+  },
+  "H1": {
+    "features": [
+      "Private School",
+      "Elite Housing",
+      "Transit Stop"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Elite Education Zone"
+  },
+  "H10": {
+    "features": [
+      "Police Station",
+      "Business District",
+      "Jail",
+      "Private School"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Power / Control Zone"
+  },
+  "I1": {
+    "features": [
+      "Golf Course",
+      "Community Garden",
+      "Elite Housing"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Elite Leisure Zone"
+  },
+  "I10": {
+    "features": [
+      "Low-Income Housing",
+      "Middle-Class Housing",
+      "Grocery Store",
+      "Police Station"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Mixed Housing Edge"
+  },
+  "J1": {
+    "features": [
+      "Country Club",
+      "Hospital",
+      "Grocery Store",
+      "Middle-Class Housing"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Upper Resource Edge"
+  },
+  "J2": {
+    "features": [
+      "Grocery Store",
+      "Elite Housing",
+      "Public School"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Elite / Education Edge"
+  },
+  "J3": {
+    "features": [
+      "Highway",
+      "Elite Housing",
+      "Country Club",
+      "Hospital"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Elite Highway Corridor"
+  },
+  "J4": {
+    "features": [
+      "Hospital",
+      "Elite Housing",
+      "Recreation Center"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Healthcare / Elite Zone"
+  },
+  "J5": {
+    "features": [
+      "Business District",
+      "Public Park"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Business Park Zone"
+  },
+  "J6": {
+    "features": [
+      "Public School",
+      "Recreation Center",
+      "Golf Course",
+      "Private School",
+      "Business District"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Education / Recreation Hub"
+  },
+  "J7": {
+    "features": [
+      "Highway",
+      "Hospital",
+      "Grocery Store",
+      "Country Club"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Service Corridor"
+  },
+  "J8": {
+    "features": [
+      "Public Park",
+      "Community Garden",
+      "Transit Stop",
+      "Middle-Class Housing",
+      "Elite Housing"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Mobility / Green Space"
+  },
+  "J9": {
+    "features": [
+      "Low-Income Housing",
+      "Middle-Class Housing",
+      "Grocery Store"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Mixed Food Access Zone"
+  },
+  "J10": {
+    "features": [
+      "Elite Housing",
+      "Highway",
+      "Landfill",
+      "City Hall"
+    ],
+    "studentInfluence": [
+      "Cameron",
+      "Chasity",
+      "Caitlin"
+    ],
+    "district": "Power / Environmental Conflict"
+  }
+}

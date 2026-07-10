@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Nonprofit Housing Help",
+    "text": "A nonprofit helped you find housing. Collect $150.",
+    "effect": "money:150"
+  },
+  {
+    "title": "Employment Barrier",
+    "text": "Employer refuses to hire you because of your criminal record. Lose next salary.",
+    "effect": "skip_salary"
+  },
+  {
+    "title": "Family Support",
+    "text": "Family provides temporary housing. Collect $100.",
+    "effect": "money:100"
+  },
+  {
+    "title": "Probation Violation",
+    "text": "You violate probation. Return to Jail.",
+    "effect": "return_jail"
+  },
+  {
+    "title": "Job Training",
+    "text": "Completed job training. Increase Payday salary by $25.",
+    "effect": "salary:25"
+  }
+]

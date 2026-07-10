@@ -1,0 +1,62 @@
+[
+  {
+    "topic": "Redlining",
+    "title": "Redlining Ends",
+    "text": "Redlining ends in your neighborhood. Collect $200.",
+    "effect": "money:200"
+  },
+  {
+    "topic": "Environmental Justice",
+    "title": "Landfill Built Nearby",
+    "text": "A landfill is built next to your home. Pay $150.",
+    "effect": "money:-150"
+  },
+  {
+    "topic": "Transit",
+    "title": "New Public Transit",
+    "text": "New public transit connects your community. Advance to any Transit space and collect $100.",
+    "effect": "money:100|advance:Transit Stop"
+  },
+  {
+    "topic": "Environmental Racism",
+    "title": "Contaminated Drinking Water",
+    "text": "Environmental racism leads to contaminated drinking water. Pay $150 for clean water and healthcare.",
+    "effect": "medical:-150"
+  },
+  {
+    "topic": "Education",
+    "title": "Public Library",
+    "text": "Your neighborhood receives a new public library. Increase Payday salary by $25 permanently.",
+    "effect": "salary:25"
+  },
+  {
+    "topic": "Education",
+    "title": "School Advocacy",
+    "text": "School funding increases after community advocacy. Collect $150.",
+    "effect": "money:150"
+  },
+  {
+    "topic": "Economy",
+    "title": "Factory Closure",
+    "text": "A local factory closes. Lose your next salary.",
+    "effect": "skip_salary"
+  },
+  {
+    "topic": "Technology",
+    "title": "Tech Company Relocation",
+    "text": "A tech company relocates to your city. Collect $250 and move to the nearest Business District.",
+    "effect": "money:250|advance:Business District"
+  },
+  {
+    "topic": "Zoning",
+    "title": "Discriminatory Zoning Challenged",
+    "text": "Community members challenge discriminatory zoning laws. Every player in a Low-Income neighborhood receives $100.",
+    "effect": "low_income_bonus"
+  },
+  {
+    "topic": "Social Change",
+    "title": "Policy Advocacy",
+    "text": "You advocate for policy change. Roll again\u2014social action creates new opportunities.",
+    "effect": "roll_again"
+  }
+]

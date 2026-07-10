@@ -1,0 +1,236 @@
+[
+  {
+    "topic": "Employment & Economy",
+    "title": "Company Downsized",
+    "text": "Your company downsized. Lose your next salary.",
+    "effect": "skip_salary"
+  },
+  {
+    "topic": "Employment & Economy",
+    "title": "Technology Replaced Your Position",
+    "text": "Technology replaced your position. Pay $200 for job training.",
+    "effect": "money:-200"
+  },
+  {
+    "topic": "Employment & Economy",
+    "title": "Inflation",
+    "text": "Inflation increased your grocery bill. Pay $100.",
+    "effect": "money:-100"
+  },
+  {
+    "topic": "Employment & Economy",
+    "title": "Hours Cut",
+    "text": "Your hours were cut at work. Collect only half your salary next time you pass Payday.",
+    "effect": "half_salary"
+  },
+  {
+    "topic": "Healthcare",
+    "title": "Unexpected Medical Bills",
+    "text": "Unexpected medical bills. Pay $250.",
+    "effect": "medical:-250"
+  },
+  {
+    "topic": "Housing",
+    "title": "Rent Increase",
+    "text": "Your landlord raises rent. Pay $150.",
+    "effect": "money:-150"
+  },
+  {
+    "topic": "Transportation",
+    "title": "Car Breakdown",
+    "text": "Your car breaks down. Roll only one die next turn.",
+    "effect": "one_die:1"
+  },
+  {
+    "topic": "Employment & Economy",
+    "title": "Laid Off",
+    "text": "You were laid off for three months. Pay $200 in living expenses.",
+    "effect": "money:-200"
+  },
+  {
+    "topic": "Education",
+    "title": "Student Loan Payment",
+    "text": "Student loan payment is due. Pay $100.",
+    "effect": "money:-100"
+  },
+  {
+    "topic": "Social Inequality",
+    "title": "Housing Discrimination",
+    "text": "Housing discrimination prevents you from purchasing property this turn.",
+    "effect": "block_purchase"
+  },
+  {
+    "topic": "Social Inequality",
+    "title": "Promotion Denied",
+    "text": "You are overlooked for a promotion despite your qualifications. Lose one turn.",
+    "effect": "skip_turn:1"
+  },
+  {
+    "topic": "Social Inequality",
+    "title": "Neighborhood Disinvestment",
+    "text": "Your neighborhood receives fewer public investments. Lose $100.",
+    "effect": "money:-100"
+  },
+  {
+    "topic": "Education",
+    "title": "School Lost Funding",
+    "text": "Your school lost funding. Pay $100 for private tutoring.",
+    "effect": "money:-100"
+  },
+  {
+    "topic": "Environmental Justice",
+    "title": "Environmental Pollution",
+    "text": "Your community experiences environmental pollution. Pay $150 in healthcare costs.",
+    "effect": "medical:-150"
+  },
+  {
+    "topic": "Family",
+    "title": "Childcare Barrier",
+    "text": "You cannot afford childcare today. Skip your next turn.",
+    "effect": "skip_turn:1"
+  },
+  {
+    "topic": "Criminal Justice",
+    "title": "Minor Offense Stop",
+    "text": "You were stopped for a minor offense. Pay $100.",
+    "effect": "money:-100"
+  },
+  {
+    "topic": "Criminal Justice",
+    "title": "Court Fees",
+    "text": "Court fees cost more than expected. Pay $150.",
+    "effect": "money:-150"
+  },
+  {
+    "topic": "Criminal Justice",
+    "title": "Background Check Delay",
+    "text": "Background check delays your new job. Miss one salary.",
+    "effect": "skip_salary"
+  },
+  {
+    "topic": "Criminal Justice",
+    "title": "Probation",
+    "text": "You receive probation. Roll only one die for two turns.",
+    "effect": "one_die:2"
+  },
+  {
+    "topic": "Gender & Opportunity",
+    "title": "Limited Opportunities",
+    "text": "Society limits your opportunities. Skip your next property purchase.",
+    "effect": "block_purchase"
+  },
+  {
+    "topic": "Gender & Opportunity",
+    "title": "Workplace Sexism",
+    "text": "Workplace sexism delays your promotion. Lose one turn.",
+    "effect": "skip_turn:1"
+  },
+  {
+    "topic": "Gender & Opportunity",
+    "title": "Breaking Barriers",
+    "text": "You challenged unfair expectations. Collect $100 for community leadership.",
+    "effect": "money:100"
+  },
+  {
+    "topic": "Gender & Opportunity",
+    "title": "Recognition",
+    "text": "You gained recognition for breaking barriers. Advance to the nearest Business District.",
+    "effect": "advance:Business District"
+  },
+  {
+    "topic": "Social Life",
+    "title": "Social Network",
+    "text": "Your social network helped you find a better job. Collect $200.",
+    "effect": "money:200"
+  },
+  {
+    "topic": "Social Life",
+    "title": "Cyberbullying",
+    "text": "You experienced cyberbullying. Miss one turn.",
+    "effect": "skip_turn:1"
+  },
+  {
+    "topic": "Social Life",
+    "title": "Emergency Helper",
+    "text": "You helped a stranger during an emergency. Collect $100.",
+    "effect": "money:100"
+  },
+  {
+    "topic": "Social Life",
+    "title": "Peer Pressure",
+    "text": "Peer pressure led to poor decisions. Pay $75.",
+    "effect": "money:-75"
+  },
+  {
+    "topic": "Family",
+    "title": "Childcare Expenses",
+    "text": "Unexpected childcare expenses. Pay $150.",
+    "effect": "money:-150"
+  },
+  {
+    "topic": "Family",
+    "title": "Elder Care",
+    "text": "Elder care responsibilities reduce your work hours. Lose your next salary.",
+    "effect": "skip_salary"
+  },
+  {
+    "topic": "Family",
+    "title": "Family Emergency",
+    "text": "Family emergency. Move directly to the Hospital.",
+    "effect": "advance:Hospital"
+  },
+  {
+    "topic": "Rare",
+    "title": "Generational Wealth",
+    "text": "You were born into generational wealth. Collect $500.",
+    "effect": "money:500"
+  },
+  {
+    "topic": "Rare",
+    "title": "Identity Theft",
+    "text": "You become the victim of identity theft. Lose one turn while your finances are restored.",
+    "effect": "skip_turn:1"
+  },
+  {
+    "topic": "Rare",
+    "title": "Natural Disaster",
+    "text": "Natural disaster damages your neighborhood. Pay $100.",
+    "effect": "money:-100"
+  },
+  {
+    "topic": "Student Idea",
+    "title": "Company Shut Down",
+    "text": "Your company shut down. No unemployment benefits. Lose next salary.",
+    "effect": "skip_salary"
+  },
+  {
+    "topic": "Student Idea",
+    "title": "Wage Garnishment",
+    "text": "Your wages are garnished for medical debt. Lose 20% of your cash.",
+    "effect": "percent_money:-20"
+  },
+  {
+    "topic": "Student Idea",
+    "title": "AI Job Replacement",
+    "text": "Artificial Intelligence replaced your job. Pay $200 for retraining.",
+    "effect": "money:-200"
+  },
+  {
+    "topic": "Student Idea",
+    "title": "Grocery Store Closure",
+    "text": "Your neighborhood loses its grocery store. Pay $50.",
+    "effect": "money:-50"
+  },
+  {
+    "topic": "Student Idea",
+    "title": "School Budget Cuts",
+    "text": "School budget cuts. Education now costs $100 more.",
+    "effect": "education_penalty:100"
+  },
+  {
+    "topic": "Student Idea",
+    "title": "Tornado Damage",
+    "text": "Tornado destroys your home. Pay $200 for repairs.",
+    "effect": "money:-200"
+  }
+]

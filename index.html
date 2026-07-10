@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sociologopoly™ | Summer 2026 SOC 1001</title>
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <main id="app">
+    <section id="titleScreen" class="screen active title-screen">
+      <div class="skyline"></div>
+      <div class="splash-card">
+        <p class="studio">Social Insight Games presents</p>
+        <h1>Sociologopoly™</h1>
+        <h2>Because Life Isn't Played on an Even Board.</h2>
+        <p class="subtitle">A Sociology Simulation of Life Chances, Social Mobility, and Structural Inequality</p>
+        <p class="credit">Created by the <strong>Summer 2026 SOC 1001 Class</strong><br>Pueblo Community College</p>
+        <button class="primary" onclick="showScreen('setupScreen')">Play</button>
+        <button onclick="showScreen('rulesScreen')">Game Rules</button>
+        <button onclick="showScreen('creditsScreen')">Credits</button>
+      </div>
+    </section>
+
+    <section id="rulesScreen" class="screen page-screen">
+      <div class="panel">
+        <h2>Game Philosophy</h2>
+        <p>Sociologopoly™ is not about becoming the richest player. It is about experiencing how social class, neighborhood, education, healthcare, gender, criminal justice, environmental conditions, government policy, and social capital shape opportunities throughout life.</p>
+        <blockquote>The game wasn't unfair because of luck. It became unfair because of the rules.</blockquote>
+        <h3>Core Rule</h3>
+        <p>Each time a player completes one full lap around the board, they pass <strong>Payday</strong> and collect their class-based Payday salary.</p>
+        <h3>Decks</h3>
+        <p><strong>Chance</strong> cards represent unexpected events and structural barriers. <strong>Community Chest</strong> cards represent support, opportunity, and social capital. <strong>Sociology Spotlight</strong> cards directly connect gameplay to sociology concepts. <strong>Reentry</strong> cards are drawn after jail.</p>
+        <button onclick="showScreen('titleScreen')">Back</button>
+      </div>
+    </section>
+
+    <section id="creditsScreen" class="screen page-screen">
+      <div class="panel">
+        <h2>Credits</h2>
+        <p><strong>Sociologopoly™</strong> was created by the <strong>Summer 2026 SOC 1001 Class</strong> at Pueblo Community College.</p>
+        <p>Student contributions shaped the city zoning, Chance and Community Chest cards, jail and reentry rules, social capital mechanics, and end-of-game reflections.</p>
+        <ul>
+          <li>Cameron — student city zoning map design</li>
+          <li>Chasity Brook Smith — student city zoning map design</li>
+          <li>Caitlin Pascoe — student city zoning map design</li>
+          <li>Summer 2026 SOC 1001 students — rules, card concepts, and sociology themes</li>
+        </ul>
+        <button onclick="showScreen('titleScreen')">Back</button>
+      </div>
+    </section>
+
+    <section id="setupScreen" class="screen page-screen">
+      <div class="panel wide">
+        <h2>Player Setup: Being Born</h2>
+        <p>Enter 2–6 players. Each player is randomly assigned a socioeconomic starting position.</p>
+        <div class="setup-row">
+          <input id="playerName" placeholder="Student/player name" maxlength="20" />
+          <button class="primary" onclick="addPlayer()">Add Player</button>
+          <button onclick="startGame()">Start Game</button>
+        </div>
+        <div id="birthReveal" class="birth-reveal"></div>
+        <div id="setupPlayers" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <section id="gameScreen" class="screen game-screen">
+      <header class="game-header">
+        <div>
+          <h1>Sociologopoly™</h1>
+          <p>Summer 2026 SOC 1001 Edition</p>
+        </div>
+        <div class="header-actions">
+          <button onclick="showEndGame()">End Game Reflection</button>
+          <button onclick="downloadReport()">Download Summary</button>
+          <button onclick="resetGame()">Reset</button>
+        </div>
+      </header>
+
+      <div class="game-layout">
+        <aside class="sidebar">
+          <h2 id="turnDisplay">Current Turn</h2>
+          <div class="round-pill" id="roundDisplay">Round 1</div>
+          <div class="dice-box" id="diceBox">
+            <div class="die">⚀</div>
+            <div class="die">⚀</div>
+          </div>
+          <button class="primary roll-btn" onclick="rollDice()">Roll Two Dice</button>
+          <button onclick="nextTurn()">End Turn</button>
+
+          <div class="deck-buttons">
+            <button onclick="drawDeck('chance')">Draw Chance</button>
+            <button onclick="drawDeck('community')">Draw Community Chest</button>
+            <button onclick="drawDeck('spotlight')">Draw Sociology Spotlight</button>
+          </div>
+
+          <div id="currentCard" class="event-card neutral">
+            <h3>Event Card</h3>
+            <p>Roll the dice or draw a card to begin.</p>
+          </div>
+
+          <div class="log-wrap">
+            <h3>Game Log</h3>
+            <div id="gameLog"></div>
+          </div>
+        </aside>
+
+        <section class="board-wrap">
+          <div class="payday-label">💼 PAYDAY: collect class-based salary after one full lap</div>
+          <div id="board" class="city-board"></div>
+        </section>
+
+        <aside class="dashboard">
+          <h2>Instructor Dashboard</h2>
+          <div id="playersPanel"></div>
+          <h3>Class Analytics</h3>
+          <div id="analytics"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="endScreen" class="screen page-screen">
+      <div class="panel wide">
+        <h2>End-of-Game Reflection</h2>
+        <p>Before reviewing final outcomes, students should discuss how the rules shaped the game.</p>
+        <div id="finalStats"></div>
+        <h3>Reflection Questions</h3>
+        <ol id="reflectionList"></ol>
+        <button class="primary" onclick="downloadReport()">Download Student Experience Summary</button>
+        <button onclick="showScreen('gameScreen')">Return to Game</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+[
+  {
+    "topic": "Education",
+    "title": "Pell Grant",
+    "text": "You received a Pell Grant. Collect $200.",
+    "effect": "money:200"
+  },
+  {
+    "topic": "Education",
+    "title": "College Scholarship",
+    "text": "You earned a college scholarship. Collect $300.",
+    "effect": "money:300"
+  },
+  {
+    "topic": "Education",
+    "title": "Trade Certification",
+    "text": "You completed a trade certification. Increase Payday salary by $50 permanently.",
+    "effect": "salary:50"
+  },
+  {
+    "topic": "Education",
+    "title": "College Graduation",
+    "text": "You graduated college. Increase Payday salary by $100 permanently.",
+    "effect": "salary:100"
+  },
+  {
+    "topic": "Education",
+    "title": "Free Tutoring",
+    "text": "You received free tutoring. Advance to your next Education space.",
+    "effect": "advance:Public School"
+  },
+  {
+    "topic": "Government Programs",
+    "title": "SNAP Benefits",
+    "text": "You qualify for SNAP benefits. Collect $100.",
+    "effect": "money:100"
+  },
+  {
+    "topic": "Government Programs",
+    "title": "Stimulus Payment",
+    "text": "You receive a stimulus payment. Collect $150.",
+    "effect": "money:150"
+  },
+  {
+    "topic": "Government Programs",
+    "title": "Housing Assistance",
+    "text": "Affordable housing assistance reduces your expenses. Collect $200.",
+    "effect": "money:200"
+  },
+  {
+    "topic": "Government Programs",
+    "title": "Medicaid Coverage",
+    "text": "Medicaid covers your medical bills. Ignore your next medical expense.",
+    "effect": "ignore_medical"
+  },
+  {
+    "topic": "Government Programs",
+    "title": "Childcare Assistance",
+    "text": "You qualify for childcare assistance. Collect $100.",
+    "effect": "money:100"
+  },
+  {
+    "topic": "Community Support",
+    "title": "Fundraiser",
+    "text": "Your neighbors organize a fundraiser after a disaster. Collect $200.",
+    "effect": "money:200"
+  },
+  {
+    "topic": "Community Support",
+    "title": "Home Repair",
+    "text": "A local nonprofit helps repair your home. Collect $150.",
+    "effect": "money:150"
+  },
+  {
+    "topic": "Community Support",
+    "title": "Mentor Recommendation",
+    "text": "Your mentor recommends you for a better job. Collect $250.",
+    "effect": "money:250"
+  },
+  {
+    "topic": "Community Support",
+    "title": "Community Garden",
+    "text": "Your community garden saves your family money. Collect $50.",
+    "effect": "money:50"
+  },
+  {
+    "topic": "Community Support",
+    "title": "Park Renovation",
+    "text": "Volunteers renovate your neighborhood park. Collect $100.",
+    "effect": "money:100"
+  },
+  {
+    "topic": "Career Success",
+    "title": "Employee of the Month",
+    "text": "You earned Employee of the Month. Collect $150.",
+    "effect": "money:150"
+  },
+  {
+    "topic": "Career Success",
+    "title": "Small Business Grant",
+    "text": "Small business grant approved. Collect $300.",
+    "effect": "money:300"
+  },
+  {
+    "topic": "Career Success",
+    "title": "Business Goes Viral",
+    "text": "Your business goes viral on social media. Collect $250.",
+    "effect": "money:250"
+  },
+  {
+    "topic": "Career Success",
+    "title": "Professional Development",
+    "text": "Your employer pays for professional development. Increase Payday salary by $50.",
+    "effect": "salary:50"
+  },
+  {
+    "topic": "Career Success",
+    "title": "Promotion",
+    "text": "You received a promotion. Advance to the next Business District.",
+    "effect": "advance:Business District"
+  },
+  {
+    "topic": "Family & Relationships",
+    "title": "Childcare Help",
+    "text": "Family member helps with childcare. Collect $100.",
+    "effect": "money:100"
+  },
+  {
+    "topic": "Family & Relationships",
+    "title": "Inherited Home",
+    "text": "You inherit your grandmother's home. Collect $400.",
+    "effect": "money:400"
+  },
+  {
+    "topic": "Family & Relationships",
+    "title": "Family Business",
+    "text": "Your family starts a successful business. Collect $250.",
+    "effect": "money:250"
+  },
+  {
+    "topic": "Family & Relationships",
+    "title": "Financial Stability",
+    "text": "You marry into financial stability. Collect $300.",
+    "effect": "money:300"
+  },
+  {
+    "topic": "Family & Relationships",
+    "title": "Return to School",
+    "text": "Family support allows you to return to school. Increase Payday salary by $50.",
+    "effect": "salary:50"
+  },
+  {
+    "topic": "Civic Engagement",
+    "title": "Volunteer Work",
+    "text": "You volunteer in your community. Every player gives you $20.",
+    "effect": "everyone_pays:20"
+  },
+  {
+    "topic": "Civic Engagement",
+    "title": "Neighborhood Clean-Up",
+    "text": "You organize a neighborhood clean-up. Collect $150.",
+    "effect": "money:150"
+  },
+  {
+    "topic": "Civic Engagement",
+    "title": "Transit Vote",
+    "text": "You vote in a local election that improves public transportation. Advance to the nearest Transit Stop.",
+    "effect": "advance:Transit Stop"
+  },
+  {
+    "topic": "Civic Engagement",
+    "title": "City Council",
+    "text": "Community members elect you to City Council. Collect $250.",
+    "effect": "money:250"
+  },
+  {
+    "topic": "Rare",
+    "title": "First-Gen Graduate",
+    "text": "You become the first person in your family to graduate college. Increase Payday salary by $150 permanently.",
+    "effect": "salary:150"
+  },
+  {
+    "topic": "Rare",
+    "title": "Mentor Opens Doors",
+    "text": "A mentor opens doors to new opportunities. Collect $300.",
+    "effect": "money:300"
+  },
+  {
+    "topic": "Rare",
+    "title": "Public Investment",
+    "text": "Your neighborhood receives a major public investment. Collect $250.",
+    "effect": "money:250"
+  },
+  {
+    "topic": "Student Idea",
+    "title": "Insurance Reward",
+    "text": "Insurance rewards preventive healthcare. Collect $50.",
+    "effect": "money:50"
+  },
+  {
+    "topic": "Student Idea",
+    "title": "Higher Income Bracket",
+    "text": "Moved into a higher income bracket. Receive immediate bonus of $200.",
+    "effect": "money:200"
+  },
+  {
+    "topic": "Student Idea",
+    "title": "Disaster Relief",
+    "text": "Government disaster relief. Receive $300.",
+    "effect": "money:300"
+  }
+]

@@ -1,0 +1,63 @@
+
+:root{
+  --bg:#0f172a; --panel:#ffffff; --ink:#0f172a; --muted:#64748b;
+  --blue:#2563eb; --gold:#facc15; --green:#16a34a; --red:#dc2626;
+  --purple:#7c3aed; --orange:#f97316; --cyan:#0891b2;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,sans-serif;background:#0f172a;color:var(--ink)}
+button{border:0;border-radius:12px;padding:11px 14px;font-weight:800;cursor:pointer;background:#e2e8f0;color:#0f172a;transition:.18s}
+button:hover{transform:translateY(-1px);filter:brightness(.96)}
+button.primary{background:var(--blue);color:white}
+input{padding:13px 14px;border-radius:12px;border:2px solid #cbd5e1;min-width:260px;font-size:16px}
+.screen{display:none;min-height:100vh;padding:24px}
+.screen.active{display:block}
+.title-screen.active{display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.skyline{position:absolute;inset:0;background:
+radial-gradient(circle at 50% 70%, rgba(37,99,235,.35), transparent 35%),
+linear-gradient(to top, rgba(15,23,42,.96), rgba(30,41,59,.8)),
+repeating-linear-gradient(90deg, rgba(255,255,255,.07) 0 6px, transparent 6px 70px)}
+.splash-card{position:relative;max-width:940px;text-align:center;color:white;padding:54px;border-radius:32px;background:rgba(15,23,42,.72);border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.studio{text-transform:uppercase;letter-spacing:.18em;color:#93c5fd;font-weight:800}
+.splash-card h1{font-size:72px;line-height:.9;margin:0;letter-spacing:-4px}
+.splash-card h2{font-size:30px;color:var(--gold);margin:16px 0}
+.subtitle{font-size:19px;color:#dbeafe}
+.credit{font-size:18px;color:#e2e8f0;margin:28px 0}
+.page-screen{background:linear-gradient(135deg,#0f172a,#1e293b)}
+.panel{max-width:860px;margin:35px auto;background:white;padding:32px;border-radius:26px;box-shadow:0 25px 60px rgba(0,0,0,.28)}
+.panel.wide{max-width:1120px}
+blockquote{border-left:7px solid var(--blue);background:#eff6ff;padding:18px;border-radius:15px;font-size:22px;font-weight:800}
+.setup-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.birth-reveal{margin:18px 0;padding:18px;border-radius:18px;background:#f8fafc;min-height:90px}
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:14px}
+.person-card{background:#f8fafc;border:2px solid #e2e8f0;border-radius:18px;padding:15px}
+.game-screen{background:#e2e8f0;padding:14px}
+.game-header{display:flex;justify-content:space-between;align-items:center;gap:12px;color:white;background:#0f172a;border-radius:20px;padding:16px 22px;margin-bottom:14px}
+.game-header h1{margin:0}.game-header p{margin:3px 0 0;color:var(--gold);font-weight:800}
+.header-actions{display:flex;gap:9px;flex-wrap:wrap}
+.game-layout{display:grid;grid-template-columns:315px 1fr 320px;gap:14px}
+.sidebar,.dashboard,.board-wrap{background:white;border-radius:20px;padding:15px;box-shadow:0 12px 35px rgba(15,23,42,.13)}
+.round-pill{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:8px 12px;border-radius:999px;font-weight:800;margin-bottom:10px}
+.dice-box{display:flex;gap:12px;justify-content:center;background:#f8fafc;border-radius:20px;padding:12px;margin:8px 0}
+.die{width:74px;height:74px;display:grid;place-items:center;font-size:54px;background:white;border-radius:18px;box-shadow:inset 0 0 0 2px #cbd5e1,0 8px 18px rgba(0,0,0,.13)}
+.die.rolling{animation:shake .45s ease-in-out}
+@keyframes shake{0%,100%{transform:rotate(0) scale(1)}25%{transform:rotate(-12deg) scale(1.06)}50%{transform:rotate(13deg) scale(.96)}75%{transform:rotate(-7deg) scale(1.04)}}
+.roll-btn{width:100%;margin-bottom:8px}
+.deck-buttons{display:grid;gap:7px;margin:12px 0}
+.event-card{padding:14px;border-radius:18px;min-height:150px;border:2px solid #cbd5e1;background:#f8fafc}
+.event-card h3{margin-top:0}.event-card.chance{background:#fef2f2;border-color:#f87171}.event-card.community{background:#f0fdf4;border-color:#4ade80}.event-card.spotlight{background:#eff6ff;border-color:#60a5fa}.event-card.reentry{background:#faf5ff;border-color:#c084fc}
+.log-wrap{background:#f8fafc;border-radius:16px;padding:10px;margin-top:12px}
+#gameLog{height:190px;overflow-y:auto;font-size:13px}#gameLog p{margin:0 0 8px;padding-bottom:8px;border-bottom:1px solid #e2e8f0}
+.payday-label{text-align:center;background:#0f172a;color:#facc15;font-weight:900;border-radius:14px;padding:10px;margin-bottom:10px}
+.city-board{display:grid;grid-template-columns:repeat(10,1fr);grid-template-rows:repeat(10,73px);gap:5px}
+.space{position:relative;border-radius:12px;padding:5px;border:2px solid #cbd5e1;overflow:hidden;font-size:9.5px;background:#f8fafc}
+.space.path{border-color:#334155;box-shadow:0 0 0 2px rgba(15,23,42,.08)}
+.coord{font-weight:900;font-size:11px}.features{display:block;line-height:1.08;margin-top:2px}.source{display:block;font-size:8px;color:#475569;margin-top:2px}
+.tokens{position:absolute;bottom:4px;left:4px;right:4px;display:flex;gap:2px;flex-wrap:wrap}
+.token{width:20px;height:20px;display:grid;place-items:center;font-size:11px;font-weight:900;border-radius:999px;color:white;border:1px solid rgba(0,0,0,.3);box-shadow:0 2px 5px rgba(0,0,0,.24)}
+.harm{background:#fee2e2;border-color:#ef4444}.low{background:#ffedd5;border-color:#f97316}.middle{background:#dcfce7;border-color:#16a34a}.elite{background:#dbeafe;border-color:#2563eb}.civic{background:#ede9fe;border-color:#7c3aed}.resource{background:#fef9c3;border-color:#eab308}.business{background:#e0f2fe;border-color:#0284c7}.transit{background:#f3e8ff;border-color:#a855f7}
+.player-mini{padding:10px;border-radius:14px;background:#f8fafc;margin-bottom:10px;border-left:6px solid #cbd5e1}.player-mini.active{border-left-color:#2563eb;background:#eff6ff}
+.stat{display:flex;justify-content:space-between;font-size:13px;margin:4px 0;gap:8px}.stat b{text-align:right}
+.final-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:15px 0}
+.final-card{background:#f8fafc;border-radius:16px;padding:14px;border:2px solid #e2e8f0}
+@media(max-width:1150px){.game-layout{grid-template-columns:1fr}.city-board{grid-template-rows:repeat(10,84px)}}
